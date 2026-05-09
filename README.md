@@ -22,6 +22,13 @@ project/
 └── data/                    ← Test videos
 ```
 
+## Deployment
+
+The application is deployed on **Hugging Face Spaces** using Docker:
+
+ [https://huggingface.co/spaces/OGB2000/intel_classification_image_last](https://huggingface.co/spaces/Binta26/computer_vision)
+
+
 ## Models
 
 | Model | Weights | Classes | Speed | GPU |
